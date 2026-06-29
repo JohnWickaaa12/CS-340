@@ -1,5 +1,3 @@
-# CS 340 Portfolio Reflection
-
 ## CS 340 Client/Server Development
 
 ### How do you write programs that are maintainable, readable, and adaptable?
